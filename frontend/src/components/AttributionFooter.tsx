@@ -14,7 +14,7 @@ export function AttributionFooter({ attribution, lang }: AttributionFooterProps)
         <div>
           <p className="font-medium text-slate-700">{attribution}</p>
           <p className="text-[11px] text-slate-400 mt-0.5">
-            {t.mapAttribution} •{" "}
+            v0.1-alpha • {t.mapAttribution} •{" "}
             <a
               href="https://github.com/icemduru/poporadar"
               target="_blank"

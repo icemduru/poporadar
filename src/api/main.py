@@ -10,7 +10,7 @@ from src.config import settings
 
 app = FastAPI(
     title="PöpöRadar API",
-    version="0.4.0",
+    version="0.1-alpha",
     description=(
         "Open-source bilingual public health surveillance API for Finland. "
         "Data sources: THL & Finnish Meteorological Institute (FMI), CC-BY-4.0."

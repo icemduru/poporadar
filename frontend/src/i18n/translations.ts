@@ -4,6 +4,7 @@ export const translations = {
   en: {
     brandSubtitle: "Finland Public Health & Wastewater Early-Warning Radar",
     apiDocs: "API Docs",
+    githubRepo: "GitHub",
     regionLabel: "Region",
     backToFinland: "All Finland (FI)",
     population: "Population",
@@ -17,7 +18,8 @@ export const translations = {
     hideChecks: "Hide checks",
     introTitle: "What is PöpöRadar?",
     introBody:
-      "This website tracks respiratory virus activity across Finland in plain language. It combines official THL wastewater testing (an early 1–2 week signal), confirmed lab cases, and Finnish Meteorological Institute weather data so you can see what is circulating near you.",
+      "This website tracks respiratory virus activity across Finland. It combines official THL wastewater testing (an early 1–2 week signal), confirmed lab cases, and Finnish Meteorological Institute weather data so you can see what is circulating near you.",
+    introDisclaimer: "Informational public-data visualization only — not medical advice.",
     popoMeterTitle: "Sickness Radar (PöpöMeter)",
     showTheMath: "Show the Math",
     wastewaterWeight: "Wastewater signal",
@@ -94,6 +96,7 @@ export const translations = {
   fi: {
     brandSubtitle: "Suomen hengitystievirusten ja jätevesiseurannan tutka",
     apiDocs: "API-dokumentaatio",
+    githubRepo: "GitHub",
     regionLabel: "Alue",
     backToFinland: "Koko Suomi (FI)",
     population: "Väestö",
@@ -107,7 +110,8 @@ export const translations = {
     hideChecks: "Piilota",
     introTitle: "Mikä on PöpöRadar?",
     introBody:
-      "Tämä sivusto seuraa hengitystievirusten tilannetta Suomessa selkokielellä. Se yhdistää THL:n jätevesiseurannan (1–2 viikon ennakkosignaali), laboratoriovahvistetut tapaukset sekä Ilmatieteen laitoksen säätiedot.",
+      "Tämä sivusto seuraa hengitystievirusten tilannetta Suomessa. Se yhdistää THL:n jätevesiseurannan (1–2 viikon ennakkosignaali), laboratoriovahvistetut tapaukset sekä Ilmatieteen laitoksen säätiedot.",
+    introDisclaimer: "Vain avoimen datan tiedotuskäyttöön — ei lääketieteellistä neuvontaa.",
     popoMeterTitle: "Tartuntatutka (PöpöMittari)",
     showTheMath: "Näytä laskukaava",
     wastewaterWeight: "Jätevesisignaali",

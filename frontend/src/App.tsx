@@ -144,6 +144,7 @@ export function App() {
             <div>
               <h2 className="text-sm font-bold text-slate-900">{t.introTitle}</h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-0.5 leading-relaxed">{t.introBody}</p>
+              <p className="text-xs font-semibold text-amber-800 mt-1.5">{t.introDisclaimer}</p>
             </div>
           </div>
         </section>

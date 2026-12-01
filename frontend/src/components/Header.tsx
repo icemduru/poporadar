@@ -1,4 +1,4 @@
-import { Activity, ExternalLink, Globe } from "lucide-react";
+import { Activity, Code2, ExternalLink, Globe } from "lucide-react";
 import { API_BASE_URL } from "../api/client";
 import type { RegionMeterSummary } from "../api/types";
 import { translations, type Lang } from "../i18n/translations";
@@ -66,6 +66,16 @@ export function Header({
             <Globe className="h-3.5 w-3.5 text-teal-600" />
             <span>{lang === "en" ? "FI" : "EN"}</span>
           </button>
+
+          <a
+            href="https://github.com/icemduru/poporadar"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-100 transition"
+          >
+            <Code2 className="h-3.5 w-3.5 text-slate-600" />
+            <span>{t.githubRepo}</span>
+          </a>
 
           <a
             href={`${API_BASE_URL}/docs`}

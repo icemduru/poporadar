@@ -1,0 +1,4236 @@
+{
+  "source_url": "https://www.thl.fi/episeuranta/jatevesi/wastewater_weekly_report.html",
+  "tables": [
+    {
+      "widget_id": "htmlwidget-4191587e538b97f78998",
+      "columns": [
+        "Date of sample",
+        "Treatment plant",
+        "Location of treatment plant",
+        "Number of residents",
+        "Inflow",
+        "Method",
+        "Uncertainties",
+        "Virus",
+        "Wastewater result from the sample",
+        "Normalized RNA count"
+      ],
+      "row_count": 4591,
+      "rows_sample": [
+        [
+          "2026-11-23",
+          "Aggregated",
+          "Aggregated",
+          null,
+          null,
+          "dPCR A",
+          null,
+          "SARS-CoV-2",
+          null,
+          49018
+        ],
+        [
+          "2026-11-23",
+          "Aggregated",
+          "Aggregated",
+          null,
+          null,
+          "dPCR A",
+          null,
+          "Influenza A",
+          null,
+          713
+        ],
+        [
+          "2026-11-23",
+          "Aggregated",
+          "Aggregated",
+          null,
+          null,
+          "dPCR A",
+          null,
+          "Influenza B",
+          null,
+          0
+        ],
+        [
+          "2026-11-23",
+          "Viikinmäki",
+          "Helsinki",
+          910000,
+          403535,
+          "dPCR A",
+          "  ",
+          "SARS-CoV-2",
+          "Detected",
+          50834
+        ],
+        [
+          "2026-11-23",
+          "Viikinmäki",
+          "Helsinki",
+          910000,
+          403535,
+          "dPCR A",
+          "  ",
+          "Influenza A",
+          "Detected (low volume)",
+          null
+        ]
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-8dada43e34288140e43f",
+      "columns": [
+        "Treatment plant",
+        "Date of reporting",
+        "Week of reporting",
+        "Virus",
+        "Cases, estimate"
+      ],
+      "row_count": 9435,
+      "rows_sample": [
+        [
+          "Aggregated",
+          "2026-11-22",
+          "2026-W47",
+          "Covid",
+          26
+        ],
+        [
+          "Aggregated",
+          "2026-11-22",
+          "2026-W47",
+          "Influenza A",
+          92
+        ],
+        [
+          "Aggregated",
+          "2026-11-22",
+          "2026-W47",
+          "Influenza B",
+          0
+        ],
+        [
+          "Alakorkalo",
+          "2026-11-22",
+          "2026-W47",
+          "Covid",
+          0
+        ],
+        [
+          "Alakorkalo",
+          "2026-11-22",
+          "2026-W47",
+          "Influenza A",
+          0
+        ]
+      ]
+    }
+  ],
+  "plotly_summaries": [
+    {
+      "widget_id": "htmlwidget-407b0422f4ff203823fd",
+      "title": "Total quantity of coronavirus RNA in wastewater and laboratory-confirmed COVID-19 cases<br />in the areas of 8 treatment plants",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 62,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            222283623754.5713,
+            263960538317.12692,
+            272374224055.17828
+          ]
+        },
+        {
+          "name": "Coronavirus RNA in wastewater, total",
+          "type": "scatter",
+          "points": 62,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            196999173861.4086,
+            281144901761.3462,
+            254503431002.7166
+          ]
+        },
+        {
+          "name": "Coronavirus RNA in wastewater, total",
+          "type": "scatter",
+          "points": 55,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            26671561118.699043,
+            36304010445.959274,
+            49017772079.14939
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 125,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            49868591837.58768,
+            48601080327.54139,
+            63011773456.7427
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 55,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            27394622570.258945,
+            35945258509.35265,
+            47927911182.579
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 111,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            49411796307.44742,
+            88609933206.2991,
+            165404564731.11725
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "Confirmed COVID-19 cases",
+          "type": "bar",
+          "points": 182,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            10,
+            26,
+            26
+          ]
+        },
+        {
+          "name": "secondary care",
+          "type": "scatter",
+          "points": 180,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            7,
+            4,
+            3
+          ]
+        },
+        {
+          "name": "primary care",
+          "type": "scatter",
+          "points": 180,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            2,
+            5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-ddd44d9c01360684b999",
+      "title": "Helsinki, Viikinmäki",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2024-02-26",
+            "2024-03-18",
+            "2023-06-27"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2026-05-11",
+            "2026-06-08"
+          ],
+          "last_y": [
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 62,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            119100864844.14574,
+            245106278472.0478,
+            213836208799.0213
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 57,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            31319141104.11297,
+            36264039723.44385,
+            50834170663.359886
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 60,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            155245633801.4162,
+            225836365683.56253,
+            228335321460.7269
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 121,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            56753659215.38441,
+            49758848744.78934,
+            59022844147.63263
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 57,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            30776900874.75,
+            37322883274.78996,
+            48172657834.08768
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 115,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            48234324518.11608,
+            71530010375.55165,
+            134821156808.63297
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 150,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            6,
+            5,
+            7
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 32,
+          "last_x": [
+            "2026-10-11",
+            "2026-10-18",
+            "2026-11-01"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-bf46fb691b12c46e21f6",
+      "title": "Joensuu, Kuhasalo",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2026-06-08"
+          ],
+          "last_y": [
+            100000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2023-07-31",
+            "2023-08-07",
+            "2023-06-27"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 4,
+          "last_x": [
+            "2025-06-09",
+            "2026-08-10",
+            "2026-09-07"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 60,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            227703795248.1632,
+            296011357830.3673,
+            350557363832.71423
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 46,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            4676769066.223469,
+            13375855483.644897,
+            13896499160.559185
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 60,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            236261911546.5832,
+            293032848088.478,
+            344228161896.60565
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 121,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            21440605490.16747,
+            22415342710.927296,
+            31764435297.29315
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 46,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            6248077748.480119,
+            9784813231.41504,
+            13931374604.491455
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 93,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            45489986284.02525,
+            94376458805.59789,
+            211212253603.16333
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 51,
+          "last_x": [
+            "2025-01-05",
+            "2025-01-12",
+            "2025-01-19"
+          ],
+          "last_y": [
+            14,
+            10,
+            11
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 131,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-546cfe2a6eb05db044cc",
+      "title": "Kuopio, Lehtoniemi",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2025-03-31",
+            "2026-06-08"
+          ],
+          "last_y": [
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 4,
+          "last_x": [
+            "2025-04-14",
+            "2026-05-11",
+            "2026-09-07"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 62,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            305168534278.65826,
+            284853290585.7547,
+            269263833207.2956
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 47,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            34067866299.119495,
+            37030659942.515724,
+            63548707979.4979
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 62,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            270814292058.3338,
+            294397933810.94196,
+            314345506483.46014
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 125,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            26709643492.589947,
+            36159628777.071594,
+            51695430232.94136
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 45,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            33910763791.04481,
+            40759946643.95631,
+            57281187308.05739
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 91,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            60051881143.63076,
+            107932354990.49171,
+            238887118291.1723
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 52,
+          "last_x": [
+            "2025-01-12",
+            "2025-01-19",
+            "2025-01-26"
+          ],
+          "last_y": [
+            13,
+            10,
+            6
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 130,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-95f3a1e84ce76f4dfbd8",
+      "title": "Oulu, Taskila",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2026-08-10"
+          ],
+          "last_y": [
+            100000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 5,
+          "last_x": [
+            "2026-06-08",
+            "2026-09-07",
+            "2026-09-21"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 61,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            217887493139.21,
+            226432532415.6,
+            199853016946.02002
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 49,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            15086686457.474997,
+            26137873209.6975,
+            43273396897.41901
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 61,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            229647012291.97855,
+            228696339644.99457,
+            226258497811.6128
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 123,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            45724841933.98238,
+            58557707784.859695,
+            88177902396.19606
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 49,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            15187620999.096798,
+            25551438926.436066,
+            43330443179.03679
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 99,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            32893019747.57416,
+            69808389601.11436,
+            189428908061.9162
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 85,
+          "last_x": [
+            "2025-12-21",
+            "2026-01-18",
+            "2026-01-25"
+          ],
+          "last_y": [
+            5,
+            5,
+            6
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 97,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-13a68e0081a131535384",
+      "title": "Rovaniemi, Alakorkalo",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2026-09-07",
+            "2026-09-21"
+          ],
+          "last_y": [
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 49,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            316140485713.3091,
+            687031153284.5455,
+            490309529992.74554
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 48,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            55904513356.63636,
+            59691370295.21454,
+            84111492980.70547
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 49,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            460470260559.35095,
+            560536589280.0637,
+            532986010197.31396
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 99,
+          "last_x": [
+            "2023-08-21 00:00:00.000000",
+            "2023-07-31 00:00:00.000000",
+            "2023-06-26 00:00:00.000000"
+          ],
+          "last_y": [
+            191116680932.61774,
+            184170397309.55695,
+            184966659434.5953
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 48,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            54551204470.21268,
+            61600385653.74811,
+            83375090427.58755
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 97,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            60695336231.84705,
+            77092202959.87032,
+            231347307613.21274
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 23,
+          "last_x": [
+            "2024-10-20",
+            "2024-11-24",
+            "2025-01-05"
+          ],
+          "last_y": [
+            8,
+            5,
+            6
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 159,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-bf556f198501065dad34",
+      "title": "Tampere, Sulkavuori",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2026-06-08"
+          ],
+          "last_y": [
+            100000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2026-08-10"
+          ],
+          "last_y": [
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 25,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            27230616415.450542,
+            47525367268.70588,
+            52702855814.05041
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 25,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            30636400659.21519,
+            43702110825.46384,
+            54901398378.45467
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 51,
+          "last_x": [
+            "2025-11-24",
+            "2025-11-17",
+            "2025-11-10"
+          ],
+          "last_y": [
+            47198429052.52606,
+            37844629320.77726,
+            33762471521.4129
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 127,
+          "last_x": [
+            "2026-10-18",
+            "2026-11-01",
+            "2026-11-15"
+          ],
+          "last_y": [
+            6,
+            5,
+            9
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 55,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-08",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-ee010236d80dd2c1b4a2",
+      "title": "Turku, Kakolanmäki",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2023-06-27"
+          ],
+          "last_y": [
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2026-06-08"
+          ],
+          "last_y": [
+            100000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2024-03-04",
+            "2023-06-27"
+          ],
+          "last_y": [
+            100000000,
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 60,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            224130096366.93335,
+            325936758808.07,
+            200152905963.63504
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 53,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            17431327496.34667,
+            36403788218.613335,
+            39848360147.32766
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 60,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            220626978524.20316,
+            251349228701.65656,
+            237881530809.47476
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 121,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            59351517627.54587,
+            53663638917.29244,
+            58346374149.69553
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 53,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            24203588017.814457,
+            32416204564.597706,
+            40581335450.03821
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 107,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            59684506300.92006,
+            98425689097.47266,
+            177907572272.2175
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 124,
+          "last_x": [
+            "2026-03-29",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            5,
+            10,
+            14
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 58,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-d63645e190d18189ebc1",
+      "title": "Vaasa, Pått",
+      "yaxis": "Quantity of coronavirus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2024-03-04",
+            "2023-06-27"
+          ],
+          "last_y": [
+            100000000,
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2026-06-08"
+          ],
+          "last_y": [
+            100000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 4,
+          "last_x": [
+            "2023-09-18",
+            "2024-04-08",
+            "2023-06-27"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            -10000000000000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2025-03-17",
+            "2026-05-11",
+            "2026-09-07"
+          ],
+          "last_y": [
+            100000000,
+            100000000,
+            100000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 57,
+          "last_x": [
+            "2024-11-25",
+            "2024-12-09",
+            "2024-12-16"
+          ],
+          "last_y": [
+            139861185805.45328,
+            153829731329.42737,
+            206293885480.61008
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 51,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            21631615165.033096,
+            20101881518.093525,
+            14698276775.87666
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 53,
+          "last_x": [
+            "2024-11-25 00:00:00.000000",
+            "2024-12-09 00:00:00.000000",
+            "2024-12-16 00:00:00.000000"
+          ],
+          "last_y": [
+            149958853505.3758,
+            162043202858.69992,
+            191677056720.50623
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 107,
+          "last_x": [
+            "2023-06-19 00:00:00.000000",
+            "2023-06-12 00:00:00.000000",
+            "2023-06-05 00:00:00.000000"
+          ],
+          "last_y": [
+            12425800121.879826,
+            15916145775.840366,
+            21874880302.563744
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 50,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            17757487097.492928,
+            19147760747.7308,
+            19485868042.636276
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 101,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-13",
+            "2024-12-30"
+          ],
+          "last_y": [
+            29772705808.570816,
+            60942966008.27359,
+            151979883300.47855
+          ]
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2024-12-23",
+            "2024-12-23",
+            "2024-12-23"
+          ],
+          "last_y": [
+            100000000000,
+            1000000000000,
+            10000000000000
+          ]
+        },
+        {
+          "name": "COVID-19 cases",
+          "type": "bar",
+          "points": 25,
+          "last_x": [
+            "2026-01-25",
+            "2026-02-15",
+            "2026-03-08"
+          ],
+          "last_y": [
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "name": "COVID-19 cases <5",
+          "type": "bar",
+          "points": 157,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-84f31fa2a7738375391e",
+      "title": "Total quantity of influenza A virus RNA in wastewater and laboratory-confirmed influenza A cases<br />in the areas of 8 treatment plants",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Influenza A virus RNA in wastewater, total",
+          "type": "scatter",
+          "points": 67,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            459868380.9846515,
+            230701104.74152237,
+            712905023.3355675
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 68,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            266156230.85399425,
+            415496308.79049766,
+            765022327.8697397
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 135,
+          "last_x": [
+            "2026-10-26",
+            "2026-10-19",
+            "2026-10-12"
+          ],
+          "last_y": [
+            130838407.37027016,
+            103225397.8910233,
+            48425256.851350725
+          ]
+        },
+        {
+          "name": "Confirmed influenza A cases",
+          "type": "bar",
+          "points": 114,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            36,
+            59,
+            92
+          ]
+        },
+        {
+          "name": "secondary care",
+          "type": "scatter",
+          "points": 112,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            10,
+            7,
+            5
+          ]
+        },
+        {
+          "name": "primary care",
+          "type": "scatter",
+          "points": 112,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            9,
+            3,
+            1
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 114,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            85.48890806818616,
+            103.3667074467311,
+            81.38606001411789
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-2555c678b28358d8dd75",
+      "title": "Helsinki, Viikinmäki",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 43,
+          "last_x": [
+            "2026-10-26",
+            "2026-11-02",
+            "2026-11-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2025-04-28",
+            "2026-11-09",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 25,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-09",
+            "2026-03-16"
+          ],
+          "last_y": [
+            11016626714.984175,
+            4587547988.516044,
+            2714946390.708132
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 96,
+          "last_x": [
+            "2026-03-16",
+            "2026-03-16",
+            "2026-03-16"
+          ],
+          "last_y": [
+            1437215683.5494173,
+            1437215683.5494173,
+            1437215683.5494173
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 193,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            5904790072.881636,
+            5904790072.881636,
+            5904790072.881636
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 72,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            20,
+            24,
+            50
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 41,
+          "last_x": [
+            "2026-09-06",
+            "2026-09-13",
+            "2026-09-27"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 100,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            52,
+            50,
+            50
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 14,
+          "last_x": [
+            "2026-08-10",
+            "2026-08-24",
+            "2026-09-07"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-608ce467b31ccbd8f229",
+      "title": "Joensuu, Kuhasalo",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 34,
+          "last_x": [
+            "2026-10-12",
+            "2026-10-19",
+            "2026-10-26"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2025-11-03",
+            "2026-11-02"
+          ],
+          "last_y": [
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 27,
+          "last_x": [
+            "2026-03-16",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            5515937602.791837,
+            4568012018.289795,
+            1879079320.6571429
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 100,
+          "last_x": [
+            "2026-11-16",
+            "2026-11-16",
+            "2026-11-16"
+          ],
+          "last_y": [
+            2043864411.9318712,
+            2043864411.9318712,
+            2043864411.9318712
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 201,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            4695000494.316491,
+            4695000494.316491,
+            4695000494.316491
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 45,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            5,
+            9,
+            12
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 68,
+          "last_x": [
+            "2026-10-18",
+            "2026-10-25",
+            "2026-11-01"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 45,
+          "last_x": [
+            "2026-03-30",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            5,
+            6,
+            10
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 69,
+          "last_x": [
+            "2026-09-28",
+            "2026-10-05",
+            "2026-10-19"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-b55407f5ba39f1c736c9",
+      "title": "Kuopio, Lehtoniemi",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 32,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2024-11-04",
+            "2025-10-13",
+            "2026-03-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 30,
+          "last_x": [
+            "2026-03-09",
+            "2026-03-16",
+            "2026-11-16"
+          ],
+          "last_y": [
+            1759837628.9790356,
+            3066559969.9947586,
+            2043167294.0377355
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 104,
+          "last_x": [
+            "2026-03-16",
+            "2026-03-16",
+            "2026-03-16"
+          ],
+          "last_y": [
+            750347595.4177682,
+            750347595.4177682,
+            750347595.4177682
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 209,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            8097121898.072757,
+            8097121898.072757,
+            8097121898.072757
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 37,
+          "last_x": [
+            "2026-02-22",
+            "2026-03-01",
+            "2026-03-08"
+          ],
+          "last_y": [
+            13,
+            12,
+            10
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 76,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 42,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-09",
+            "2026-03-16"
+          ],
+          "last_y": [
+            13,
+            16,
+            9
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 72,
+          "last_x": [
+            "2026-10-05",
+            "2026-10-12",
+            "2026-10-19"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-0e6339a34c66a71e3f37",
+      "title": "Oulu, Taskila",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 32,
+          "last_x": [
+            "2026-09-21",
+            "2026-10-12",
+            "2026-10-19"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 7,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 28,
+          "last_x": [
+            "2026-03-16",
+            "2026-03-23",
+            "2026-11-23"
+          ],
+          "last_y": [
+            3329334238.5300007,
+            2198360227.6159997,
+            2070302464.756
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 100,
+          "last_x": [
+            "2026-03-23",
+            "2026-03-23",
+            "2026-03-23"
+          ],
+          "last_y": [
+            1214381595.3179557,
+            1214381595.3179557,
+            1214381595.3179557
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 201,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            9344231874.89922,
+            9344231874.89922,
+            9344231874.89922
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 55,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            5,
+            7,
+            7
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 58,
+          "last_x": [
+            "2026-09-27",
+            "2026-10-04",
+            "2026-10-11"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 58,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            12,
+            10,
+            9
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 56,
+          "last_x": [
+            "2026-08-17",
+            "2026-08-24",
+            "2026-08-31"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-c35ef9f590a96ae2ed36",
+      "title": "Rovaniemi, Alakorkalo",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 31,
+          "last_x": [
+            "2026-09-07",
+            "2026-09-21",
+            "2026-10-26"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2025-11-03",
+            "2026-10-12",
+            "2026-11-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 28,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-23"
+          ],
+          "last_y": [
+            7138820018.6,
+            2920618358.5909095,
+            6423104106.312727
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 96,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-09",
+            "2026-11-09"
+          ],
+          "last_y": [
+            2510269232.758776,
+            2510269232.758776,
+            2510269232.758776
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 193,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            56618554026.23067,
+            56618554026.23067,
+            56618554026.23067
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 21,
+          "last_x": [
+            "2026-01-18",
+            "2026-01-25",
+            "2026-02-15"
+          ],
+          "last_y": [
+            12,
+            5,
+            5
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 92,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 37,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            9,
+            7,
+            6
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 77,
+          "last_x": [
+            "2026-08-24",
+            "2026-08-31",
+            "2026-09-14"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-7db9934b04b1270af40b",
+      "title": "Tampere, Sulkavuori",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 10,
+          "last_x": [
+            "2026-10-26",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2026-04-13",
+            "2026-11-02",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 11,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-09",
+            "2026-03-16"
+          ],
+          "last_y": [
+            10284208796.235294,
+            5846567951.428572,
+            2467552837.4076242
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 44,
+          "last_x": [
+            "2026-03-16",
+            "2026-03-16",
+            "2026-03-16"
+          ],
+          "last_y": [
+            1966809573.5959885,
+            1966809573.5959885,
+            1966809573.5959885
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 89,
+          "last_x": [
+            "2025-12-15",
+            "2025-12-15",
+            "2025-12-15"
+          ],
+          "last_y": [
+            14580493653.738806,
+            14580493653.738806,
+            14580493653.738806
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 54,
+          "last_x": [
+            "2026-10-18",
+            "2026-11-01",
+            "2026-11-22"
+          ],
+          "last_y": [
+            6,
+            6,
+            7
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 59,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-08",
+            "2026-11-15"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 56,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            5,
+            15,
+            13
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 58,
+          "last_x": [
+            "2026-07-20",
+            "2026-08-10",
+            "2026-08-24"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-966c806c101291351b70",
+      "title": "Turku, Kakolanmäki",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 42,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 2,
+          "last_x": [
+            "2025-05-12",
+            "2026-03-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 22,
+          "last_x": [
+            "2026-02-23",
+            "2026-03-02",
+            "2026-03-09"
+          ],
+          "last_y": [
+            27616624037.578335,
+            30124744920.299335,
+            6283815603.328
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 88,
+          "last_x": [
+            "2026-03-09",
+            "2026-03-09",
+            "2026-03-09"
+          ],
+          "last_y": [
+            4772690513.626993,
+            4772690513.626993,
+            4772690513.626993
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 177,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            4422813979.784225,
+            4422813979.784225,
+            4422813979.784225
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 50,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            6,
+            9,
+            10
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 63,
+          "last_x": [
+            "2026-10-18",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 55,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 59,
+          "last_x": [
+            "2026-06-08",
+            "2026-06-15",
+            "2026-06-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-a943619c88c228114237",
+      "title": "Vaasa, Pått",
+      "yaxis": "Quantity of influenza A virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 38,
+          "last_x": [
+            "2026-10-26",
+            "2026-11-02",
+            "2026-11-09"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 8,
+          "last_x": [
+            "2026-04-13",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 21,
+          "last_x": [
+            "2026-02-16",
+            "2026-02-23",
+            "2026-03-02"
+          ],
+          "last_y": [
+            9266948347.05324,
+            4831394530.191367,
+            10759948331.07626
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 72,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-02",
+            "2026-03-02"
+          ],
+          "last_y": [
+            2194261596.4812503,
+            2194261596.4812503,
+            2194261596.4812503
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 145,
+          "last_x": [
+            "2025-02-10",
+            "2025-02-10",
+            "2025-02-10"
+          ],
+          "last_y": [
+            8085461424.3337965,
+            8085461424.3337965,
+            8085461424.3337965
+          ]
+        },
+        {
+          "name": "Influenza A cases",
+          "type": "bar",
+          "points": 26,
+          "last_x": [
+            "2026-02-15",
+            "2026-02-22",
+            "2026-10-25"
+          ],
+          "last_y": [
+            10,
+            5,
+            7
+          ]
+        },
+        {
+          "name": "Influenza A cases <5",
+          "type": "bar",
+          "points": 87,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 32,
+          "last_x": [
+            "2026-02-16",
+            "2026-02-23",
+            "2026-03-02"
+          ],
+          "last_y": [
+            21,
+            14,
+            7
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 82,
+          "last_x": [
+            "2026-10-12",
+            "2026-10-19",
+            "2026-11-02"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-d7ca30ac7b4e79bf53c1",
+      "title": "Total quantity of influenza B virus RNA in wastewater and laboratory-confirmed influenza B cases<br />in the areas of 8 treatment plants",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Influenza B virus RNA in wastewater, total",
+          "type": "scatter",
+          "points": 67,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 60,
+          "last_x": [
+            "2026-08-10",
+            "2026-09-07",
+            "2026-09-21"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 120,
+          "last_x": [
+            "2025-10-20",
+            "2025-10-13",
+            "2025-10-06"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Confirmed influenza B cases",
+          "type": "bar",
+          "points": 114,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2,
+            0,
+            3
+          ]
+        },
+        {
+          "name": "secondary care",
+          "type": "scatter",
+          "points": 112,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "primary care",
+          "type": "scatter",
+          "points": 112,
+          "last_x": [
+            "2026-10-25",
+            "2026-11-01",
+            "2026-11-08"
+          ],
+          "last_y": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 114,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            85.48890806818616,
+            103.3667074467311,
+            81.38606001411789
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-539f6233a962a1226a8d",
+      "title": "Helsinki, Viikinmäki",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 53,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 10,
+          "last_x": [
+            "2026-02-23",
+            "2026-04-13",
+            "2026-05-11"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 8,
+          "last_x": [
+            "2025-03-17",
+            "2025-03-31",
+            "2025-04-14"
+          ],
+          "last_y": [
+            5778481118.447472,
+            3225759898.9736266,
+            3671120725.955165
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 28,
+          "last_x": [
+            "2025-04-14",
+            "2025-04-14",
+            "2025-04-14"
+          ],
+          "last_y": [
+            1386891283.1497383,
+            1386891283.1497383,
+            1386891283.1497383
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 57,
+          "last_x": [
+            "2025-02-10",
+            "2025-02-10",
+            "2025-02-10"
+          ],
+          "last_y": [
+            3650935597.894094,
+            3650935597.894094,
+            3650935597.894094
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 20,
+          "last_x": [
+            "2025-04-27",
+            "2026-04-26",
+            "2026-05-17"
+          ],
+          "last_y": [
+            12,
+            6,
+            5
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 93,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 100,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            52,
+            50,
+            50
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 14,
+          "last_x": [
+            "2026-08-10",
+            "2026-08-24",
+            "2026-09-07"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-1a8f3a523ffff3c22110",
+      "title": "Joensuu, Kuhasalo",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 57,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2025-02-17"
+          ],
+          "last_y": [
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 5,
+          "last_x": [
+            "2025-03-17",
+            "2025-03-31",
+            "2025-04-14"
+          ],
+          "last_y": [
+            1886883020.632653,
+            5333457362.95102,
+            3962563832.4775515
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 16,
+          "last_x": [
+            "2025-04-14",
+            "2025-04-14",
+            "2025-04-14"
+          ],
+          "last_y": [
+            100043156.6523614,
+            100043156.6523614,
+            100043156.6523614
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 33,
+          "last_x": [
+            "2025-03-10",
+            "2025-03-10",
+            "2025-03-10"
+          ],
+          "last_y": [
+            100663751.19258866,
+            100663751.19258866,
+            100663751.19258866
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 1,
+          "last_x": [
+            "2025-04-13"
+          ],
+          "last_y": [
+            6
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 112,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 45,
+          "last_x": [
+            "2026-03-30",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            5,
+            6,
+            10
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 69,
+          "last_x": [
+            "2026-09-28",
+            "2026-10-05",
+            "2026-10-19"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-fd652e63b03846284c69",
+      "title": "Kuopio, Lehtoniemi",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 53,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2024-12-30"
+          ],
+          "last_y": [
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 11,
+          "last_x": [
+            "2025-03-31",
+            "2025-04-14",
+            "2025-05-12"
+          ],
+          "last_y": [
+            7748192976.849056,
+            5454730516.628931,
+            4470435740.641509
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 44,
+          "last_x": [
+            "2025-05-12",
+            "2025-05-12",
+            "2025-05-12"
+          ],
+          "last_y": [
+            111292424.79685296,
+            111292424.79685296,
+            111292424.79685296
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 89,
+          "last_x": [
+            "2025-01-13",
+            "2025-01-13",
+            "2025-01-13"
+          ],
+          "last_y": [
+            1343342651.4144914,
+            1343342651.4144914,
+            1343342651.4144914
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 8,
+          "last_x": [
+            "2025-03-30",
+            "2025-04-06",
+            "2025-04-20"
+          ],
+          "last_y": [
+            6,
+            6,
+            6
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 105,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 42,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-09",
+            "2026-03-16"
+          ],
+          "last_y": [
+            13,
+            16,
+            9
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 72,
+          "last_x": [
+            "2026-10-05",
+            "2026-10-12",
+            "2026-10-19"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-ded7fd4c03bdad7e2f11",
+      "title": "Oulu, Taskila",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 54,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 6,
+          "last_x": [
+            "2025-02-03",
+            "2025-04-14",
+            "2025-05-12"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 7,
+          "last_x": [
+            "2025-03-10",
+            "2025-03-17",
+            "2025-03-31"
+          ],
+          "last_y": [
+            3731472765.8370004,
+            3662313360.48,
+            5873551906.647
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 24,
+          "last_x": [
+            "2025-03-31",
+            "2025-03-31",
+            "2025-03-31"
+          ],
+          "last_y": [
+            100404231.15961698,
+            100404231.15961698,
+            100404231.15961698
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 49,
+          "last_x": [
+            "2025-02-10",
+            "2025-02-10",
+            "2025-02-10"
+          ],
+          "last_y": [
+            103938340.00809231,
+            103938340.00809231,
+            103938340.00809231
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 15,
+          "last_x": [
+            "2025-04-13",
+            "2025-04-20",
+            "2025-05-04"
+          ],
+          "last_y": [
+            5,
+            6,
+            5
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 98,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 58,
+          "last_x": [
+            "2026-11-02",
+            "2026-11-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            12,
+            10,
+            9
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 56,
+          "last_x": [
+            "2026-08-17",
+            "2026-08-24",
+            "2026-08-31"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-b654441efa4a3be11a7e",
+      "title": "Rovaniemi, Alakorkalo",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 43,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 5,
+          "last_x": [
+            "2026-02-16",
+            "2026-02-23",
+            "2026-03-09"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 14,
+          "last_x": [
+            "2025-03-31",
+            "2025-04-14",
+            "2025-05-12"
+          ],
+          "last_y": [
+            3089159353.756364,
+            3466816327.3672724,
+            4757962051.280001
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 44,
+          "last_x": [
+            "2025-05-12",
+            "2025-05-12",
+            "2025-05-12"
+          ],
+          "last_y": [
+            418605458.5907485,
+            418605458.5907485,
+            418605458.5907485
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 89,
+          "last_x": [
+            "2024-12-30",
+            "2024-12-30",
+            "2024-12-30"
+          ],
+          "last_y": [
+            62211855466.529396,
+            62211855466.529396,
+            62211855466.529396
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 6,
+          "last_x": [
+            "2025-01-05",
+            "2025-01-12",
+            "2025-01-19"
+          ],
+          "last_y": [
+            9,
+            12,
+            9
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 107,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 37,
+          "last_x": [
+            "2026-03-02",
+            "2026-03-09",
+            "2026-11-16"
+          ],
+          "last_y": [
+            9,
+            7,
+            6
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 77,
+          "last_x": [
+            "2026-08-24",
+            "2026-08-31",
+            "2026-09-14"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-6bfdb498ef3e32d08c6a",
+      "title": "Tampere, Sulkavuori",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 24,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2026-02-16",
+            "2026-03-02",
+            "2026-03-16"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": null,
+          "type": "scatter",
+          "points": 0,
+          "last_x": [],
+          "last_y": []
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 13,
+          "last_x": [
+            "2025-04-13",
+            "2025-04-20",
+            "2025-04-27"
+          ],
+          "last_y": [
+            5,
+            16,
+            6
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 100,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 56,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            5,
+            15,
+            13
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 58,
+          "last_x": [
+            "2026-07-20",
+            "2026-08-10",
+            "2026-08-24"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-cdd3e641ac4e57914723",
+      "title": "Turku, Kakolanmäki",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 55,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 1,
+          "last_x": [
+            "2025-01-13"
+          ],
+          "last_y": [
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 10,
+          "last_x": [
+            "2025-03-31",
+            "2025-04-14",
+            "2025-05-12"
+          ],
+          "last_y": [
+            3661066401.1753325,
+            7743707938.950001,
+            2778826573.109333
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 40,
+          "last_x": [
+            "2025-05-12",
+            "2025-05-12",
+            "2025-05-12"
+          ],
+          "last_y": [
+            656505673.7075557,
+            656505673.7075557,
+            656505673.7075557
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 81,
+          "last_x": [
+            "2025-01-20",
+            "2025-01-20",
+            "2025-01-20"
+          ],
+          "last_y": [
+            985608368.4835498,
+            985608368.4835498,
+            985608368.4835498
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 15,
+          "last_x": [
+            "2025-04-13",
+            "2025-04-20",
+            "2025-05-04"
+          ],
+          "last_y": [
+            10,
+            7,
+            7
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 98,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 55,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            6,
+            7,
+            5
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 59,
+          "last_x": [
+            "2026-06-08",
+            "2026-06-15",
+            "2026-06-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    },
+    {
+      "widget_id": "htmlwidget-9228aacbe00de0e386ca",
+      "title": "Vaasa, Pått",
+      "yaxis": "Quantity of influenza B virus in wastewater<br>(log<sub>10</sub> RNA copies) / 1 000 people / day",
+      "traces": [
+        {
+          "name": "Not detected",
+          "type": "scatter",
+          "points": 56,
+          "last_x": [
+            "2026-11-09",
+            "2026-11-16",
+            "2026-11-23"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected (low volume)",
+          "type": "scatter",
+          "points": 3,
+          "last_x": [
+            "2025-02-03",
+            "2025-08-25",
+            "2025-09-01"
+          ],
+          "last_y": [
+            1000000,
+            1000000,
+            1000000
+          ]
+        },
+        {
+          "name": "Detected",
+          "type": "scatter",
+          "points": 8,
+          "last_x": [
+            "2025-03-31",
+            "2025-04-14",
+            "2025-05-12"
+          ],
+          "last_y": [
+            9950130362.814388,
+            2049515359.410072,
+            1924279508.6374104
+          ]
+        },
+        {
+          "name": "Trend",
+          "type": "scatter",
+          "points": 32,
+          "last_x": [
+            "2025-05-12",
+            "2025-05-12",
+            "2025-05-12"
+          ],
+          "last_y": [
+            100026722.36218947,
+            100026722.36218947,
+            100026722.36218947
+          ]
+        },
+        {
+          "name": "#D96FC0",
+          "type": "scatter",
+          "points": 65,
+          "last_x": [
+            "2025-02-10",
+            "2025-02-10",
+            "2025-02-10"
+          ],
+          "last_y": [
+            100950897.16282792,
+            100950897.16282792,
+            100950897.16282792
+          ]
+        },
+        {
+          "name": "Influenza B cases",
+          "type": "bar",
+          "points": 4,
+          "last_x": [
+            "2025-02-23",
+            "2025-03-30",
+            "2025-04-06"
+          ],
+          "last_y": [
+            6,
+            5,
+            9
+          ]
+        },
+        {
+          "name": "Influenza B cases <5",
+          "type": "bar",
+          "points": 109,
+          "last_x": [
+            "2026-11-08",
+            "2026-11-15",
+            "2026-11-22"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        },
+        {
+          "name": "ILI-visits",
+          "type": "bar",
+          "points": 32,
+          "last_x": [
+            "2026-02-16",
+            "2026-02-23",
+            "2026-03-02"
+          ],
+          "last_y": [
+            21,
+            14,
+            7
+          ]
+        },
+        {
+          "name": "ILI-visits <5",
+          "type": "bar",
+          "points": 82,
+          "last_x": [
+            "2026-10-12",
+            "2026-10-19",
+            "2026-11-02"
+          ],
+          "last_y": [
+            2.5,
+            2.5,
+            2.5
+          ]
+        }
+      ]
+    }
+  ]
+}

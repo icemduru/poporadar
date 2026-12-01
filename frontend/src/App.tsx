@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Flame, RefreshCw, ShieldCheck, Sparkles, Waves } from "lucide-react";
+import { Activity, Flame, RefreshCw, ShieldCheck, Sparkles, Waves } from "lucide-react";
 import { apiClient } from "./api/client";
 import type {
   AlertsResponse,
@@ -85,8 +85,11 @@ export function App() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-slate-50 text-slate-600 text-sm">
-        {t.loading}
+      <div className="min-h-screen flex flex-col items-center justify-center gap-3 bg-slate-50 text-slate-600 text-sm">
+        <div className="h-10 w-10 rounded-xl bg-teal-600/10 text-teal-700 flex items-center justify-center animate-pulse">
+          <Activity className="h-5 w-5" />
+        </div>
+        <span>{t.loading}</span>
       </div>
     );
   }

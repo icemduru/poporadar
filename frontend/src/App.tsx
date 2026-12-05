@@ -187,7 +187,7 @@ export function App() {
               meter={activeMeter}
               detail={regionDetail}
               lang={lang}
-              onOpenMath={() => setMathOpen(true)}
+              onSelectFinland={() => setSelectedRegion("FI")}
             />
 
             <EarlyWarningBanner
@@ -279,7 +279,11 @@ export function App() {
         <PipelineStatusBar health={health} lang={lang} />
       </main>
 
-      <AttributionFooter attribution={meter.attribution} lang={lang} />
+      <AttributionFooter
+        attribution={meter.attribution}
+        lang={lang}
+        onOpenMath={() => setMathOpen(true)}
+      />
 
       <MethodologyDrawer
         open={mathOpen}

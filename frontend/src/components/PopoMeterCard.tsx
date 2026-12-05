@@ -1,4 +1,4 @@
-import { Activity, Calculator, CloudSnow, Droplets, Info } from "lucide-react";
+import { Activity, CloudSnow, Droplets, Globe, Info } from "lucide-react";
 import type { RegionDetailResponse, RegionMeterSummary } from "../api/types";
 import { translations, type Lang } from "../i18n/translations";
 import { formatRegionName } from "../utils/regionLabels";
@@ -7,7 +7,7 @@ interface PopoMeterCardProps {
   meter: RegionMeterSummary;
   detail: RegionDetailResponse | null;
   lang: Lang;
-  onOpenMath: () => void;
+  onSelectFinland: () => void;
 }
 
 const TIER_STYLES: Record<string, { badge: string; stroke: string }> = {
@@ -36,7 +36,7 @@ const VIRUS_LABELS: Record<string, { en: string; fi: string }> = {
   sars_cov_2: { en: "Coronavirus SARS-CoV-2", fi: "Koronavirus SARS-CoV-2" },
 };
 
-export function PopoMeterCard({ meter, detail, lang, onOpenMath }: PopoMeterCardProps) {
+export function PopoMeterCard({ meter, detail, lang, onSelectFinland }: PopoMeterCardProps) {
   const t = translations[lang];
   const style = TIER_STYLES[meter.color] || TIER_STYLES.yellow;
   const regionTitle = formatRegionName(
@@ -77,14 +77,16 @@ export function PopoMeterCard({ meter, detail, lang, onOpenMath }: PopoMeterCard
           )}
         </div>
 
-        <button
-          type="button"
-          onClick={onOpenMath}
-          className="inline-flex items-center gap-1.5 rounded-lg border border-teal-200 bg-teal-50 px-3 py-1.5 text-xs font-semibold text-teal-800 hover:bg-teal-100 transition cursor-pointer"
-        >
-          <Calculator className="h-3.5 w-3.5" />
-          <span>{t.showTheMath}</span>
-        </button>
+        {meter.region_code !== "FI" && (
+          <button
+            type="button"
+            onClick={onSelectFinland}
+            className="inline-flex items-center gap-1.5 rounded-lg border border-teal-200 bg-teal-50 px-3 py-1.5 text-xs font-semibold text-teal-800 hover:bg-teal-100 transition cursor-pointer"
+          >
+            <Globe className="h-3.5 w-3.5" />
+            <span>{t.showAllFinland}</span>
+          </button>
+        )}
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">

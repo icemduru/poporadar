@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">PöpöRadar App Icon</title>
+  <desc>Nordic radar scope with wastewater signal waves, stylized respiratory microbe core, and active detection blips.</desc>
+  <defs>
+    <!-- Deep Nordic Midnight-Navy Background -->
+    <radialGradient id="bgGrad" cx="35%" cy="28%" r="78%">
+      <stop offset="0%" stop-color="#133352" />
+      <stop offset="52%" stop-color="#0B1D33" />
+      <stop offset="100%" stop-color="#071220" />
+    </radialGradient>
+
+    <!-- Subtle Glass Edge Highlight -->
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.22" />
+    </linearGradient>
+
+    <!-- Radar Sweep Wedge Gradient (bright at leading edge -20deg, fading back to -85deg) -->
+    <linearGradient id="sweepGrad" gradientUnits="userSpaceOnUse" x1="427" y1="194" x2="272" y2="75">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.46" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Wastewater Wave Gradients -->
+    <linearGradient id="waveBackGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#0369A1" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="waveFrontGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.05" />
+    </linearGradient>
+
+    <!-- Microbe Core 3D Radial Gradient -->
+    <radialGradient id="coreGrad" cx="36%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#99F6E4" />
+      <stop offset="38%" stop-color="#2DD4BF" />
+      <stop offset="78%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#0F5257" />
+    </radialGradient>
+
+    <!-- Spike Bulb Gradient -->
+    <radialGradient id="bulbGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#99F6E4" />
+      <stop offset="55%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </radialGradient>
+
+    <!-- Primary Coral Blip Glow -->
+    <radialGradient id="coralGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.55" />
+      <stop offset="60%" stop-color="#F97316" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Microbe Soft Shadow / Glow -->
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <!-- Clip Path for Outer Radar Circle -->
+    <clipPath id="radarClip">
+      <circle cx="256" cy="256" r="181" />
+    </clipPath>
+  </defs>
+
+  <!-- Squircle Container -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)" />
+  <rect x="17.5" y="17.5" width="477" height="477" rx="110.5" fill="none" stroke="url(#borderGlow)" stroke-width="2" />
+
+  <!-- Subtle Outer Radar Halo -->
+  <circle cx="256" cy="256" r="186" fill="none" stroke="#38BDF8" stroke-opacity="0.07" stroke-width="8" />
+
+  <!-- Wastewater Early-Signal Waves (Clipped to Radar Scope) -->
+  <g clip-path="url(#radarClip)">
+    <path d="M 56 320 C 122 292, 188 348, 256 320 C 324 292, 390 348, 456 320 L 456 452 L 56 452 Z"
+          fill="url(#waveBackGrad)" />
+    <path d="M 56 320 C 122 292, 188 348, 256 320 C 324 292, 390 348, 456 320"
+          fill="none" stroke="#38BDF8" stroke-opacity="0.34" stroke-width="2" />
+
+    <path d="M 56 350 C 126 376, 192 324, 256 350 C 320 376, 386 324, 456 350 L 456 452 L 56 452 Z"
+          fill="url(#waveFrontGrad)" />
+    <path d="M 56 350 C 126 376, 192 324, 256 350 C 320 376, 386 324, 456 350"
+          fill="none" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="2" />
+  </g>
+
+  <!-- Radar Grid: Crosshairs & Cardinal Ticks -->
+  <g stroke="#38BDF8" stroke-linecap="round">
+    <line x1="74" y1="256" x2="438" y2="256" stroke-opacity="0.14" stroke-width="1.5" />
+    <line x1="256" y1="74" x2="256" y2="438" stroke-opacity="0.14" stroke-width="1.5" />
+    <!-- Diagonal faint bearings -->
+    <line x1="127" y1="127" x2="385" y2="385" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 8" />
+    <line x1="385" y1="127" x2="127" y2="385" stroke-opacity="0.07" stroke-width="1" stroke-dasharray="4 8" />
+
+    <!-- Cardinal Tick Marks -->
+    <line x1="256" y1="64" x2="256" y2="82" stroke-opacity="0.38" stroke-width="2.5" />
+    <line x1="256" y1="430" x2="256" y2="448" stroke-opacity="0.38" stroke-width="2.5" />
+    <line x1="64" y1="256" x2="82" y2="256" stroke-opacity="0.38" stroke-width="2.5" />
+    <line x1="430" y1="256" x2="448" y2="256" stroke-opacity="0.38" stroke-width="2.5" />
+  </g>
+
+  <!-- Concentric Radar Scope Rings -->
+  <g fill="none" stroke="#38BDF8">
+    <circle cx="256" cy="256" r="182" stroke-opacity="0.30" stroke-width="2.5" />
+    <circle cx="256" cy="256" r="126" stroke-opacity="0.20" stroke-width="1.75" stroke-dasharray="6 6" />
+    <circle cx="256" cy="256" r="70" stroke-opacity="0.24" stroke-width="1.75" />
+  </g>
+
+  <!-- Luminous Radar Sweep Wedge (-85 deg to -20 deg) -->
+  <g>
+    <path d="M 256 256 L 271.86 74.69 A 182 182 0 0 1 427.02 193.75 Z" fill="url(#sweepGrad)" />
+    <line x1="256" y1="256" x2="427.02" y2="193.75" stroke="#5EEAD4" stroke-width="2.75" stroke-linecap="round" stroke-opacity="0.88" />
+    <circle cx="427.02" cy="193.75" r="3.5" fill="#99F6E4" opacity="0.9" />
+  </g>
+
+  <!-- Active Radar Blips -->
+  <!-- Secondary Subtle Cyan-Mint Ping (Lower-Left) -->
+  <g transform="translate(166, 336)">
+    <circle cx="0" cy="0" r="12" fill="none" stroke="#38BDF8" stroke-opacity="0.32" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="5" fill="#38BDF8" fill-opacity="0.85" />
+  </g>
+
+  <!-- Primary Coral Virus Activity Ping (Caught in Sweep Wedge) -->
+  <g transform="translate(352, 168)">
+    <circle cx="0" cy="0" r="28" fill="url(#coralGlow)" />
+    <circle cx="0" cy="0" r="21" fill="none" stroke="#FB7185" stroke-opacity="0.32" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="13" fill="none" stroke="#FB7185" stroke-opacity="0.62" stroke-width="2" />
+    <circle cx="0" cy="0" r="6.5" fill="#FB7185" />
+    <circle cx="-1.5" cy="-1.5" r="2.3" fill="#FFE4E6" />
+  </g>
+
+  <!-- Stylized Geometric "Pöpö" (Microbe) Core -->
+  <g transform="translate(256, 256)" filter="url(#softGlow)">
+    <!-- 8 Symmetrical Radial Spikes -->
+    <g stroke="#14B8A6" stroke-width="9.5" stroke-linecap="round">
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(0)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(45)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(90)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(135)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(180)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(225)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(270)" />
+      <line x1="0" y1="-34" x2="0" y2="-63" transform="rotate(315)" />
+    </g>
+
+    <!-- 8 Spike Bulbs -->
+    <g fill="url(#bulbGrad)" stroke="#99F6E4" stroke-opacity="0.4" stroke-width="1">
+      <circle cx="0" cy="-65" r="10" transform="rotate(0)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(45)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(90)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(135)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(180)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(225)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(270)" />
+      <circle cx="0" cy="-65" r="10" transform="rotate(315)" />
+    </g>
+
+    <!-- Central Spherical Body -->
+    <circle cx="0" cy="0" r="42" fill="url(#coreGrad)" stroke="#99F6E4" stroke-opacity="0.45" stroke-width="1.5" />
+
+    <!-- Specular Crescent Highlight -->
+    <path d="M -26 -14 A 30 30 0 0 1 12 -28" fill="none" stroke="#CCFBF1" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Subtle Geometric Cellular Dots (Sleek Civic-Tech Texture) -->
+    <circle cx="-13" cy="-9" r="6.5" fill="#0F4C54" fill-opacity="0.34" />
+    <circle cx="14" cy="-5" r="5" fill="#0F4C54" fill-opacity="0.28" />
+    <circle cx="-2" cy="14" r="7.5" fill="#0F4C54" fill-opacity="0.30" />
+    <circle cx="-14" cy="-10" r="2.2" fill="#CCFBF1" fill-opacity="0.45" />
+    <circle cx="-3" cy="12" r="2" fill="#CCFBF1" fill-opacity="0.35" />
+  </g>
+</svg>

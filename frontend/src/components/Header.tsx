@@ -1,4 +1,4 @@
-import { Activity, Globe } from "lucide-react";
+import { Globe } from "lucide-react";
 import type { RegionMeterSummary } from "../api/types";
 import { translations, type Lang } from "../i18n/translations";
 import { formatRegionName } from "../utils/regionLabels";
@@ -28,9 +28,11 @@ export function Header({
         {/* Top Row: Brand on left, Language toggle always top-right */}
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 min-w-0">
-            <div className="h-9 w-9 rounded-xl bg-teal-600 text-white flex items-center justify-center shadow-xs shrink-0">
-              <Activity className="h-5 w-5" />
-            </div>
+            <img
+              src="/poporadar-icon.svg"
+              alt="PöpöRadar"
+              className="h-10 w-10 rounded-xl shadow-xs shrink-0"
+            />
             <div className="min-w-0">
               <div className="flex items-center gap-2">
                 <h1 className="text-lg font-bold tracking-tight text-slate-900">PöpöRadar</h1>

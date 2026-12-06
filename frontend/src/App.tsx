@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
-  Activity,
   ChevronDown,
   ChevronUp,
   Flame,
@@ -95,10 +94,12 @@ export function App() {
 
   if (loading) {
     return (
-      <div className="min-h-screen flex flex-col items-center justify-center gap-3 bg-slate-50 text-slate-600 text-sm">
-        <div className="h-10 w-10 rounded-xl bg-teal-600/10 text-teal-700 flex items-center justify-center animate-pulse">
-          <Activity className="h-5 w-5" />
-        </div>
+      <div className="min-h-screen flex flex-col items-center justify-center gap-4 bg-slate-50 text-slate-600 text-sm">
+        <img
+          src="/poporadar-icon-animated.svg"
+          alt="PöpöRadar"
+          className="h-20 w-20 rounded-2xl shadow-sm"
+        />
         <span>{t.loading}</span>
       </div>
     );

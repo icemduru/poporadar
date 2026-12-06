@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="PöpöRadar Favicon">
+  <defs>
+    <radialGradient id="favBg" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#143759" />
+      <stop offset="100%" stop-color="#071322" />
+    </radialGradient>
+    <linearGradient id="favSweep" x1="100%" y1="45%" x2="35%" y2="0%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
+    </linearGradient>
+    <radialGradient id="favCore" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#99F6E4" />
+      <stop offset="55%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#0F766E" />
+    </radialGradient>
+  </defs>
+
+  <!-- Bold Squircle -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#favBg)" />
+
+  <!-- 2 High-Contrast Radar Rings -->
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.75" />
+  <circle cx="32" cy="32" r="14.5" fill="none" stroke="#38BDF8" stroke-opacity="0.25" stroke-width="1.25" />
+
+  <!-- Bright Sweep Wedge (-85 deg to -20 deg at r=23 around (32,32)) -->
+  <path d="M 32 32 L 34.0 9.09 A 23 23 0 0 1 53.61 24.13 Z" fill="url(#favSweep)" />
+  <line x1="32" y1="32" x2="53.61" y2="24.13" stroke="#5EEAD4" stroke-width="1.75" stroke-linecap="round" />
+
+  <!-- Crisp Coral Ping Dot -->
+  <circle cx="44" cy="20" r="3.4" fill="#FB7185" />
+  <circle cx="44" cy="20" r="1.4" fill="#FFE4E6" />
+
+  <!-- Bold Simplified 8-Spike Microbe Core -->
+  <g transform="translate(32, 32)">
+    <g stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="round">
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(0)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(45)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(90)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(135)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(180)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(225)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(270)" />
+      <line x1="0" y1="-6" x2="0" y2="-11.5" transform="rotate(315)" />
+    </g>
+    <g fill="#5EEAD4">
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(0)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(45)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(90)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(135)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(180)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(225)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(270)" />
+      <circle cx="0" cy="-12" r="2.2" transform="rotate(315)" />
+    </g>
+    <circle cx="0" cy="0" r="7.5" fill="url(#favCore)" />
+  </g>
+</svg>

@@ -53,7 +53,7 @@ def get_methodology() -> MethodologyResponse:
         ],
         formulas={
             "clinical_subscore": "clamp(0, 100, (rolling_4w_incidence / p95_clinical_pathogen) * 85)",
-            "wastewater_subscore": "clamp(0, 100, (ln(1 + wastewater_rna) / p95_ln_wastewater_pathogen) * 85)",
+            "wastewater_subscore": "empirical_percentile_rank(wastewater_rna, historical_positive_values_for_pathogen) * 100 (0 when RNA = 0)",
             "momentum_subscore": "clamp(0, 100, 50 + clamp(activity_weighted_wow_pct, -50, 100) * 0.5)",
             "composite_with_wastewater": "clamp(0, 100, 0.45 * wastewater + 0.35 * clinical + 0.20 * momentum)",
             "composite_fallback": "clamp(0, 100, 0.65 * clinical + 0.35 * momentum)",

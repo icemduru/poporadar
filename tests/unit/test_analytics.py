@@ -8,7 +8,11 @@ from src.analytics.early_warning import (
     build_clinical_alert_messages,
     build_wastewater_alert_messages,
 )
-from src.analytics.popometer import classify_tier, compute_popometer_score
+from src.analytics.popometer import (
+    classify_tier,
+    compute_popometer_score,
+    empirical_percentile_score,
+)
 from src.analytics.weather_context import (
     classify_weather_context,
     compute_absolute_humidity_g_m3,
@@ -59,6 +63,15 @@ def test_compute_popometer_clamps_extremes() -> None:
     high, _, _ = compute_popometer_score(150.0, 200.0, 180.0)
     assert low == 0
     assert high == 100
+
+
+def test_empirical_percentile_score() -> None:
+    history = [100.0, 500.0, 1000.0, 5000.0]
+    assert empirical_percentile_score(0.0, history) == 0.0
+    assert empirical_percentile_score(500.0, []) == 0.0
+    assert empirical_percentile_score(500.0, history) == 50.0
+    assert empirical_percentile_score(5000.0, history) == 100.0
+    assert empirical_percentile_score(9999.0, history) == 100.0
 
 
 def test_weather_absolute_humidity_and_badges() -> None:

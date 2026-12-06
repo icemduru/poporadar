@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-import math
+from bisect import bisect_right
 from dataclasses import dataclass
 from datetime import date
 
@@ -137,6 +137,14 @@ def get_target_complete_week(conn: psycopg.Connection) -> tuple[date, str]:
     return row[0], row[1]
 
 
+def empirical_percentile_score(value: float, sorted_positive_history: list[float]) -> float:
+    """Rank value (0-100) against historical positive measurements for the same pathogen."""
+    if value <= 0.0 or not sorted_positive_history:
+        return 0.0
+    rank = bisect_right(sorted_positive_history, value)
+    return clamp((rank / len(sorted_positive_history)) * 100.0)
+
+
 def _blend_top_scores(scores: list[float]) -> float:
     if not scores:
         return 0.0
@@ -152,7 +160,7 @@ def refresh_popometer_scores(conn: psycopg.Connection) -> int:
     target_week, target_iso_week = get_target_complete_week(conn)
 
     with conn.cursor() as cur:
-        # 1. Per-pathogen 95th-percentile baselines for transparent normalization
+        # 1. Per-pathogen 95th-percentile clinical baseline + positive wastewater distributions
         cur.execute(
             """
             SELECT
@@ -160,23 +168,24 @@ def refresh_popometer_scores(conn: psycopg.Connection) -> int:
                 GREATEST(
                     COALESCE(PERCENTILE_CONT(0.95) WITHIN GROUP (ORDER BY rolling_4w_incidence), 1.0),
                     1.0
-                ) AS p95_clinical,
-                GREATEST(
-                    COALESCE(
-                        PERCENTILE_CONT(0.95) WITHIN GROUP (ORDER BY LN(1 + wastewater_rna))
-                        FILTER (WHERE wastewater_rna IS NOT NULL AND wastewater_rna > 0),
-                        10.0
-                    ),
-                    1.0
-                ) AS p95_ww_log
+                ) AS p95_clinical
             FROM analytics.regional_weekly_metrics
             GROUP BY pathogen_code
             """
         )
-        baselines = {
-            row[0]: {"p95_clinical": float(row[1]), "p95_ww_log": float(row[2])}
-            for row in cur.fetchall()
-        }
+        clinical_baselines = {row[0]: float(row[1]) for row in cur.fetchall()}
+
+        cur.execute(
+            """
+            SELECT
+                pathogen_code,
+                ARRAY_AGG(wastewater_rna::float8 ORDER BY wastewater_rna) AS sorted_vals
+            FROM analytics.regional_weekly_metrics
+            WHERE wastewater_rna IS NOT NULL AND wastewater_rna > 0
+            GROUP BY pathogen_code
+            """
+        )
+        ww_history: dict[str, list[float]] = {row[0]: list(row[1]) for row in cur.fetchall()}
 
         # 2. Fetch target week metrics for every region + latest wastewater within 14 days if sampled bi-weekly
         cur.execute(
@@ -215,15 +224,13 @@ def refresh_popometer_scores(conn: psycopg.Connection) -> int:
 
     by_region: dict[str, list[dict]] = {}
     for reg, path, cases, inc, roll4, clin_wow, ww_rna, ww_wow in rows:
-        base = baselines.get(path, {"p95_clinical": 1.0, "p95_ww_log": 10.0})
+        p95_clin = clinical_baselines.get(path, 1.0)
         roll4_f = float(roll4)
-        clin_s = clamp((roll4_f / base["p95_clinical"]) * 85.0)
+        clin_s = clamp((roll4_f / p95_clin) * 85.0)
 
         ww_s: float | None = None
         if ww_rna is not None:
-            ww_f = float(ww_rna)
-            ww_log = math.log1p(ww_f)
-            ww_s = clamp((ww_log / base["p95_ww_log"]) * 85.0)
+            ww_s = empirical_percentile_score(float(ww_rna), ww_history.get(path, []))
 
         # Dampen momentum when absolute incidence is tiny to prevent low-count percentage spikes
         activity_weight = min(1.0, roll4_f / 2.0)
@@ -235,6 +242,7 @@ def refresh_popometer_scores(conn: psycopg.Connection) -> int:
             0.55 * eff_ww_wow + 0.45 * eff_clin_wow if eff_ww_wow is not None else eff_clin_wow
         )
         mom_s = clamp(50.0 + clamp(combined_wow, -50.0, 100.0) * 0.5)
+        combined_sub, _, _ = compute_popometer_score(clin_s, mom_s, ww_s)
 
         by_region.setdefault(reg, []).append(
             {
@@ -248,6 +256,7 @@ def refresh_popometer_scores(conn: psycopg.Connection) -> int:
                 "clinical_subscore": round(clin_s, 2),
                 "wastewater_subscore": round(ww_s, 2) if ww_s is not None else None,
                 "momentum_subscore": round(mom_s, 2),
+                "combined_subscore": combined_sub,
             }
         )
 
@@ -264,11 +273,7 @@ def refresh_popometer_scores(conn: psycopg.Connection) -> int:
 
         dominant_item = max(
             items,
-            key=lambda i: (
-                i["wastewater_subscore"]
-                if i["wastewater_subscore"] is not None
-                else i["clinical_subscore"]
-            ),
+            key=lambda i: (i["combined_subscore"], i["incidence_per_100k"]),
         )
         details = {
             "weights": (

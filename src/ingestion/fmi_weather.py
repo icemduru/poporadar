@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 from collections import defaultdict
 from datetime import UTC, date, datetime, timedelta
 
@@ -10,7 +11,10 @@ import psycopg
 from lxml import etree
 
 from src.config import settings
+from src.ingestion.http import get_with_retry
 from src.ingestion.models import FmiWeatherDailyRecord
+
+logger = logging.getLogger(__name__)
 
 FMI_WFS_URL = "https://opendata.fmi.fi/wfs"
 FMI_STORED_QUERY = "fmi::observations::weather::hourly::simple"
@@ -109,7 +113,8 @@ def fetch_fmi_weather_for_region(
     cursor_start = start_dt
     while cursor_start < end_dt:
         cursor_end = min(cursor_start + timedelta(days=7), end_dt)
-        resp = client.get(
+        resp = get_with_retry(
+            client,
             FMI_WFS_URL,
             params={
                 "service": "WFS",
@@ -122,7 +127,6 @@ def fetch_fmi_weather_for_region(
                 "parameters": FMI_PARAMETERS,
             },
         )
-        resp.raise_for_status()
         for rec in parse_fmi_hourly_xml(resp.content, region_code=region_code, place=place):
             # Prefer record with more sample hours if day straddles two 7-day chunks
             existing = merged_by_day.get(rec.obs_date)
@@ -141,8 +145,18 @@ def ingest_fmi_weather(
     """Fetch FMI weather observations for all 23 regions and upsert into raw.fmi_weather_daily."""
     days = lookback_days or settings.weather_lookback_days
     all_records: list[FmiWeatherDailyRecord] = []
+    failed_regions: list[str] = []
     for region_code, place in REGION_FMI_PLACES.items():
-        all_records.extend(fetch_fmi_weather_for_region(client, region_code, place, days))
+        try:
+            all_records.extend(fetch_fmi_weather_for_region(client, region_code, place, days))
+        except httpx.HTTPError as exc:
+            failed_regions.append(f"{region_code}({place})")
+            logger.warning(
+                "Skipping FMI station %s (%s) after retries: %s", region_code, place, exc
+            )
+
+    if not all_records:
+        raise RuntimeError(f"All FMI stations failed: {', '.join(failed_regions)}")
 
     with conn.cursor() as cur:
         cur.executemany(

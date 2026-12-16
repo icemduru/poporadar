@@ -9,6 +9,7 @@ import httpx
 import psycopg
 
 from src.config import settings
+from src.ingestion.http import get_with_retry
 from src.ingestion.models import ThlClinicalCaseRecord
 
 SAMPO_DIMS_URL = (
@@ -103,8 +104,7 @@ def fetch_thl_clinical_cases(
     years: list[int] | None = None,
 ) -> list[ThlClinicalCaseRecord]:
     target_years = {str(y) for y in (years or settings.clinical_years)}
-    dims_resp = client.get(SAMPO_DIMS_URL)
-    dims_resp.raise_for_status()
+    dims_resp = get_with_retry(client, SAMPO_DIMS_URL)
     dims = parse_jsonp(dims_resp.text)
 
     # Dimension 0: microbes
@@ -135,7 +135,8 @@ def fetch_thl_clinical_cases(
             week_sids = ".".join(str(w["sid"]) for w in week_nodes)
             week_sid_to_code = {str(w["sid"]): str(w["code"]) for w in week_nodes}
 
-            resp = client.get(
+            resp = get_with_retry(
+                client,
                 SAMPO_DATA_URL,
                 params={
                     "row": f"hva-{hva_root['sid']}L",
@@ -143,7 +144,6 @@ def fetch_thl_clinical_cases(
                     "filter": f"nidrreportgroup-{microbe_sid}",
                 },
             )
-            resp.raise_for_status()
             dataset = resp.json()["dataset"]
             all_records.extend(
                 unpack_casesweek_slice(

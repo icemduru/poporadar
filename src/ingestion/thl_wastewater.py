@@ -8,6 +8,7 @@ from datetime import date
 import httpx
 import psycopg
 
+from src.ingestion.http import get_with_retry
 from src.ingestion.models import ThlWastewaterRecord
 
 THL_WASTEWATER_URL = "https://www.thl.fi/episeuranta/jatevesi/wastewater_weekly_report.html"
@@ -111,8 +112,7 @@ def parse_wastewater_html(html: str) -> list[ThlWastewaterRecord]:
 
 
 def fetch_thl_wastewater(client: httpx.Client) -> list[ThlWastewaterRecord]:
-    resp = client.get(THL_WASTEWATER_URL)
-    resp.raise_for_status()
+    resp = get_with_retry(client, THL_WASTEWATER_URL)
     return parse_wastewater_html(resp.text)
 
 

@@ -6,6 +6,7 @@ import httpx
 import psycopg
 
 from src.config import settings
+from src.ingestion.http import get_with_retry
 from src.ingestion.models import SotkanetPopulationRecord, SotkanetRegionRecord
 
 SOTKANET_REGIONS_URL = "https://sotkanet.fi/rest/1.1/regions"
@@ -15,8 +16,7 @@ TARGET_CATEGORIES = {"HYVINVOINTIALUE", "MAA"}
 
 
 def fetch_sotkanet_regions(client: httpx.Client) -> list[SotkanetRegionRecord]:
-    resp = client.get(SOTKANET_REGIONS_URL)
-    resp.raise_for_status()
+    resp = get_with_retry(client, SOTKANET_REGIONS_URL)
     records: list[SotkanetRegionRecord] = []
     for item in resp.json():
         if item.get("category") not in TARGET_CATEGORIES:
@@ -40,7 +40,8 @@ def fetch_sotkanet_populations(
     years: list[int] | None = None,
 ) -> list[SotkanetPopulationRecord]:
     target_years = years or settings.population_years
-    resp = client.get(
+    resp = get_with_retry(
+        client,
         SOTKANET_DATA_URL,
         params={
             "indicator": POPULATION_INDICATOR_ID,
@@ -48,7 +49,6 @@ def fetch_sotkanet_populations(
             "genders": "total",
         },
     )
-    resp.raise_for_status()
     records: list[SotkanetPopulationRecord] = []
     for row in resp.json():
         rid = int(row["region"])
